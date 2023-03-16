@@ -65,3 +65,4 @@ if (STRING.isEmpty('')) {...}
 
 There are no default exports.  All imports should be by named item.
 
+Any items beginning with and underscore (_) are intended to only be used internally (by the class or implementation).  Using them is heavily discouraged.  If they are needed, another function should be created to access them.
